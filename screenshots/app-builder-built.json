@@ -1,0 +1,43 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "电工技术实验报告",
+      "hasCanvas": false,
+      "bodyTextLen": 575,
+      "bodyTextHash": "37fc7e18888dfac0529b0de31a09f344ae3d6921b8a9c9c52844e9c33c756a8c",
+      "bodyTextPrefix": "潍坊科技学院 · 电工技术实验 报告手册 · 理论完成稿 打印本页 封面 一 · 基尔霍夫 二 · 叠加 三 · 戴维南 四 ·",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "电工技术实验报告",
+      "hasCanvas": false,
+      "bodyTextLen": 575,
+      "bodyTextHash": "37fc7e18888dfac0529b0de31a09f344ae3d6921b8a9c9c52844e9c33c756a8c",
+      "bodyTextPrefix": "潍坊科技学院 · 电工技术实验 报告手册 · 理论完成稿 打印本页 封面 一 · 基尔霍夫 二 · 叠加 三 · 戴维南 四 ·",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text replaced (similar length, page start changed)",
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}
